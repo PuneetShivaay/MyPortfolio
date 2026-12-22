@@ -38,3 +38,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .content-collections
+
+# claude code (personal notes)
+CLAUDE.local.md
+CAREER_PROGRESS.local.md

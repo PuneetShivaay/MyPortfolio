@@ -43,7 +43,7 @@ export default function Page() {
 
               <BlurFade delay={BLUR_FADE_DELAY}>
                 <p className="text-muted-foreground max-w-[600px] md:text-lg lg:text-xl leading-relaxed">
-                  Frontend Software Engineer with 5+ years of experience building enterprise
+                  Frontend Software Engineer with 6+ years of experience building enterprise
                   applications for <GoogleText /> and <DirecTVText /> using React.js and Next.js.
                 </p>
               </BlurFade>
@@ -52,7 +52,7 @@ export default function Page() {
               <BlurFade delay={BLUR_FADE_DELAY * 2} className="pt-3">
                 <div className="flex flex-wrap items-center gap-3">
                   <a
-                    href="/docs/resume/PuneetKumarResume.pdf"
+                    href={DATA.resumeUrl}
                     download="Puneet_Kumar_Resume.pdf"
                     className="inline-flex items-center gap-2 rounded-xl bg-foreground text-background px-4 py-2 text-sm font-medium transition hover:opacity-90 active:scale-95 shadow-sm"
                   >
@@ -60,7 +60,7 @@ export default function Page() {
                     Download Resume
                   </a>
                   <a
-                    href="/docs/resume/PuneetKumarResume.pdf"
+                    href={DATA.resumeUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-xl border border-border bg-secondary/30 text-foreground px-4 py-2 text-sm font-medium transition hover:bg-secondary/60 active:scale-95"
