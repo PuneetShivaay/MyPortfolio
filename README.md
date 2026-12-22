@@ -138,6 +138,21 @@ src/data/resume.tsx
 
 Update the relevant personal information, experience, education, projects, and other portfolio details there.
 
+### Updating the Resume PDF
+
+The resume PDF is served from:
+
+```text
+public/docs/resume/PuneetKumarResume.pdf
+```
+
+To publish a new resume:
+
+1. Replace the file above with your new PDF, keeping the **same filename**.
+2. Commit and push (via a PR to `main`). Vercel redeploys automatically.
+
+No code changes are needed. The path is defined once as `RESUME_URL` in `src/data/resume.tsx` and used by the navbar and the "Download Resume" / "View PDF" buttons. Only edit `RESUME_URL` if you rename the file.
+
 ### Blog Content
 
 Blog posts are stored in:

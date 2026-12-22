@@ -1,14 +1,18 @@
 import { Icons } from "@/components/icons";
 import { FileText, HomeIcon, NotebookIcon } from "lucide-react";
 
+// Replace the PDF at this path (same filename) to update the resume everywhere.
+const RESUME_URL = "/docs/resume/PuneetKumarResume.pdf";
+
 export const DATA = {
+  resumeUrl: RESUME_URL,
   name: "Puneet Kumar",
   initials: "PK",
   url: "https://puneetshivaay.vercel.app",
   location: "Noida, India",
   locationLink: "https://www.google.com/maps/place/Noida",
   description:
-    "Frontend Software Engineer with 5+ years of experience building enterprise applications for Google and DirecTV using React.js and Next.js.",
+    "Frontend Software Engineer with 6+ years of experience building enterprise applications for Google and DirecTV using React.js and Next.js.",
   summary:
     "Experienced Frontend Software Engineer skilled in frontend architecture, reusable component libraries, REST API integration, authentication, and web performance optimization. Proven track record in delivering high-quality software in Agile environments, driving enterprise operations efficiency, and scaling production web applications.",
   avatarUrl: "/images/me/puneetphoto.jpg", // Add your photo in /public/me.jpg or replace with external image URL
@@ -74,7 +78,7 @@ export const DATA = {
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
     {
-      href: "/docs/resume/PuneetKumarResume.pdf",
+      href: RESUME_URL,
       icon: FileText,
       label: "Resume",
     },
@@ -147,7 +151,7 @@ export const DATA = {
           start: "Sep 2020",
           end: "Dec 2021",
           description:
-            "Developed and launched 10+ responsive web and mobile applications using React.js, Flutter, Python, Django, and Firebase. Built reusable frontend component structures and refactored data-fetching modules, boosting user engagement by 20%.",
+            "Developed and launched 10+ responsive web and mobile applications using React.js, Flutter, Python, Django, and Firebase. Built reusable frontend component structures and refactored data-fetching modules, boosting user engagement by 20%. Worked directly with the client to gather requirements and demo progress, and mentored junior developers in React and Flutter through code reviews and pair programming.",
         },
       ],
     },
@@ -326,7 +330,7 @@ export const DATA = {
         },
         {
           type: "Source",
-          href: "https://github.com/PuneetShivaay/Convert-Website-into-App",
+          href: "https://github.com/PuneetShivaay/PetMets",
           icon: <Icons.github className="size-3" />,
         },
       ],
@@ -339,7 +343,7 @@ export const DATA = {
       dates: "Open Source",
       active: true,
       description:
-        "Built a cross-platform Flutter/Dart utility enabling rapid conversion of web applications into native mobile applications. Recognized with 26+ stars and 14+ forks on GitHub.",
+        "Built a cross-platform Flutter/Dart utility enabling rapid conversion of web applications into native mobile applications. Recognized with 27+ stars and 15+ forks on GitHub.",
       technologies: ["Flutter", "Dart", "Mobile", "Android", "iOS"],
       links: [
         {
